@@ -1,0 +1,98 @@
+[
+  {
+    "id": "sydney-city-stay",
+    "name": "Sydney City Stay",
+    "city": "Sydney",
+    "state": "NSW",
+    "address": "477 Kent Street, Sydney CBD, 2000 Sydney, Australia",
+    "roomsCount": 48,
+    "established": 2016,
+    "stars": 3,
+    "bookingRating": 7.4,
+    "totalReviews": 1289,
+    "description": "Sydney City Stay is located in central Sydney, offering modern air-conditioned rooms with a flat-screen TV, microwave, refrigerator, and private bathroom. The property features a 24-hour front desk, laundry facilities, and free WiFi throughout. Town Hall Station is a 5-minute walk away, and Darling Harbour is within 600 metres.",
+    "amenities": ["Free WiFi", "Air Conditioning", "24-Hour Front Desk", "Laundry", "Non-Smoking Rooms", "Heating", "Elevator", "Daily Housekeeping"],
+    "image": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/310693792.jpg?k=1b61e0be1e2b2b99c1e28e5c4dcae7c46af8f8d75d5e6e5c5c6be0e4cebe7d0d&o=",
+    "categoryRatings": {
+      "staff": 7.8,
+      "facilities": 7.2,
+      "cleanliness": 7.5,
+      "comfort": 7.3,
+      "valueForMoney": 7.3,
+      "location": 8.8,
+      "freeWifi": 7.5
+    }
+  },
+  {
+    "id": "venus-potts-point",
+    "name": "Venus Potts Point",
+    "city": "Sydney",
+    "state": "NSW",
+    "address": "62 Darlinghurst Road, Potts Point, 2011 Sydney, Australia",
+    "roomsCount": 36,
+    "established": 2018,
+    "stars": 3.5,
+    "bookingRating": 7.5,
+    "totalReviews": 876,
+    "description": "Located in the vibrant Potts Point neighbourhood of Sydney, Venus Potts Point offers modern accommodation with air conditioning, a flat-screen TV, kitchenette, and private bathroom. Kings Cross Station is a 3-minute walk, and the Royal Botanic Garden is 1.2 km away. The area is known for its trendy cafés, bars, and restaurants.",
+    "amenities": ["Free WiFi", "Air Conditioning", "Kitchen/Kitchenette", "Laundry", "Non-Smoking Rooms", "Heating", "Elevator", "Express Check-in/Check-out"],
+    "image": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/439015775.jpg?k=a9c8f5e5d6e5e5c5c6be0e4cebe7d0d1b61e0be1e2b2b99c1e28e5c4dcae7c46&o=",
+    "categoryRatings": {
+      "staff": 7.6,
+      "facilities": 7.3,
+      "cleanliness": 7.6,
+      "comfort": 7.4,
+      "valueForMoney": 7.2,
+      "location": 8.5,
+      "freeWifi": 7.8
+    }
+  },
+  {
+    "id": "venus-surry-hills",
+    "name": "Venus Surry Hills",
+    "city": "Sydney",
+    "state": "NSW",
+    "address": "500 Elizabeth Street, Surry Hills, 2010 Sydney, Australia",
+    "roomsCount": 42,
+    "established": 2019,
+    "stars": 3.5,
+    "bookingRating": 7.2,
+    "totalReviews": 734,
+    "description": "Venus Surry Hills is situated in the creative Surry Hills district of Sydney, offering contemporary rooms with air conditioning, a flat-screen TV, and private bathroom. Central Station is within a 10-minute walk. The neighbourhood is famous for its independent galleries, boutique shops, and multicultural dining options.",
+    "amenities": ["Free WiFi", "Air Conditioning", "Laundry", "Non-Smoking Rooms", "Heating", "Daily Housekeeping", "Luggage Storage", "Express Check-in/Check-out"],
+    "image": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/418222789.jpg?k=b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3&o=",
+    "categoryRatings": {
+      "staff": 7.4,
+      "facilities": 7.0,
+      "cleanliness": 7.2,
+      "comfort": 7.1,
+      "valueForMoney": 7.0,
+      "location": 8.2,
+      "freeWifi": 7.6
+    }
+  },
+  {
+    "id": "darling-harbour-hostel",
+    "name": "Darling Harbour Hostel - Near ICC",
+    "city": "Sydney",
+    "state": "NSW",
+    "address": "22 Allen Street, Sydney CBD, 2009 Sydney, Australia",
+    "roomsCount": 85,
+    "established": 2014,
+    "stars": 4,
+    "bookingRating": 7.0,
+    "totalReviews": 4242,
+    "description": "Darling Harbour Hostel - Near ICC in Sydney offers adults-only accommodation with air-conditioning, private bathrooms, and carpeted floors. Each room includes a shower and dining area. Guests enjoy a garden, free WiFi, lounge, shared kitchen, outdoor seating area, and full-day security. Located in the city centre, the hostel is an 8-minute walk from the Australian National Maritime Museum and 3-minute walk to the International Convention Centre Sydney.",
+    "amenities": ["Free WiFi", "Laundry", "Air Conditioning", "Daily Housekeeping", "Heating", "Garden", "Shared Lounge", "Express Check-in/Check-out", "Lockers", "Security"],
+    "image": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/296404836.jpg?k=c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4&o=",
+    "categoryRatings": {
+      "staff": 7.8,
+      "facilities": 7.1,
+      "cleanliness": 7.1,
+      "comfort": 7.1,
+      "valueForMoney": 7.8,
+      "location": 8.4,
+      "freeWifi": 8.4
+    }
+  }
+]
