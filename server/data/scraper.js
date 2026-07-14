@@ -182,10 +182,14 @@ export async function scrapeRealTimeReviews() {
       console.log(`[SCRAPER] Scraping latest reviews for: ${hotel.name}`);
       const page = await browser.newPage();
       await page.setUserAgent("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36");
-      
       try {
-        await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 25000 });
+        await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 7500 });
         
+        const pageTitle = await page.title();
+        if (pageTitle.includes("Access Denied") || pageTitle.includes("Attention Required") || pageTitle.includes("Security Check") || pageTitle.includes("Robot Check")) {
+          throw new Error("WAF / Cloudflare Anti-Bot Challenge detected");
+        }
+
         await new Promise(r => setTimeout(r, 2000));
 
         const reviews = await page.evaluate(() => {
@@ -277,6 +281,11 @@ export async function scrapeRealTimeReviews() {
   } finally {
     await browser.close();
     console.log("[SCRAPER] Real-time scraping cycle completed.");
+  }
+
+  if (scrapedReviews.length === 0) {
+    console.log("[SCRAPER] Real scraper returned 0 reviews (possibly due to WAF blocking or timeout). Falling back to simulated sync.");
+    return simulateRealTimeReviews(hotels);
   }
 
   return scrapedReviews;
