@@ -4,7 +4,7 @@ AuraStay IQ is a premium, real-time intelligence dashboard designed for Australi
 
 ---
 
-## 🌟 Key Features
+##  Key Features
 
 ### 1. **Reputation & Review Management**
 - **SLA Tracking**: Identifies cleanliness issues under rating thresholds, flagging them for immediate response.
@@ -32,7 +32,7 @@ A floating management drawer located at the bottom of the screen allowing you to
 
 ---
 
-## 🛠️ Technology Stack
+##  Technology Stack
 
 - **Frontend**: React 19, TypeScript, Vite, Recharts, Lucide Icons, Vanilla CSS (curated dark mode and glassmorphism UI).
 - **Backend**: Express (Node.js), Puppeteer (for review scraping).
@@ -40,7 +40,7 @@ A floating management drawer located at the bottom of the screen allowing you to
 
 ---
 
-## 🚀 Getting Started Locally
+##  Getting Started Locally
 
 ### Prerequisites
 - Node.js (v18 or higher)
@@ -65,7 +65,7 @@ Open **`http://localhost:5173`** in your browser.
 
 ---
 
-## 🌐 Production Deployment
+##  Production Deployment
 
 This project is configured with a hybrid-scraping architecture to ensure it runs flawlessly on cloud hosting platforms.
 
